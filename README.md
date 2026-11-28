@@ -36,7 +36,7 @@ The second method does not add an email link or the address in structured data.
 
 Rebuild with your exact public address:
 
-`python3 build.py https://kabbalahweb.vercel.app`
+`python3 build.py [https://kabbalahguidance.vercel.app](https://kabbalahguidance.vercel.app)`
 
 This adds canonical tags, `og:url`, breadcrumb data, `sitemap.xml` and the sitemap line in `robots.txt`. Include `CONTACT_EMAIL` as shown above if you use that method. Repeat when you move to your own domain, and redirect the old address to the new one in Vercel under **Settings**, then **Domains**.
 
